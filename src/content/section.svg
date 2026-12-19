@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340">
+<title>Positive incidence and lift on a cambered section</title>
+<rect width="760" height="340" fill="#f1f6fb"/>
+<defs><marker id="end" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#173451"/></marker></defs>
+<g fill="none" stroke="#173451" stroke-width="3">
+<path d="M210 168C200 116 354 102 680 252C376 183 218 209 210 168Z" fill="#cee2ef"/>
+<path d="M210 168L680 252"/>
+<path d="M210 168Q263 92 680 252" stroke="#a93232" stroke-dasharray="9 6"/>
+<path d="M22 168H190M337 130V22" marker-end="url(#end)"/>
+<path d="M210 168H704" stroke-dasharray="4 6" stroke-width="1.5"/>
+<path d="M507 168Q507 195 502 220" stroke="#a93232"/>
+<path d="M432 103L397 154M370 256L398 202" stroke-width="1.6"/>
+</g>
+<g font-family="sans-serif" font-size="21" fill="#173451">
+<text x="22" y="148">Freestream U∞</text><text x="350" y="42">Lift L′</text>
+<text x="432" y="96" fill="#972525">Mean camber line</text><text x="315" y="279">Chord c</text>
+<text x="518" y="201" fill="#972525">+α</text><text x="125" y="222">Leading edge</text><text x="605" y="289">Trailing edge</text>
+</g></svg>

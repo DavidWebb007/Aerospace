@@ -1,0 +1,73 @@
+---
+import {
+  subjects,
+  children,
+  route,
+  ch,
+  path,
+  inventory,
+  type NodeRecord,
+} from "../model";
+import { available } from "../site";
+interface Props {
+  subject?: NodeRecord;
+  compact?: boolean;
+}
+const { subject, compact } = Astro.props;
+---
+
+<div class="tree">
+  {(subject ? [subject] : subjects).map((s) => (
+    <details
+      class="subject"
+      open={!!subject || (compact && s.id === ch.subjectId)}
+    >
+      <summary>
+        {s.title} <small>{children(s.id).length} modules</small>
+      </summary>
+      {!subject && <a href={route(s)}>Subject overview →</a>}
+      {children(s.id).map((m) => {
+        const leaves = children(m.id);
+        const source = inventory.find(
+          (x) => x.id === leaves[0].sourceItemIds[0],
+        )!;
+        return (
+          <details class="module" open={m.id === ch.moduleId && available}>
+            <summary>
+              {m.title}{" "}
+              <small>
+                {m.category === "GA"
+                  ? [
+                      "",
+                      "Verbal",
+                      "Verbal",
+                      "Quantitative",
+                      "Quantitative",
+                      "Analytical",
+                      "Spatial",
+                    ][m.order]
+                  : m.category}
+              </small>
+            </summary>
+            <ul>
+              {leaves.map((l) => (
+                <li id={l.id}>
+                  {available && l.lessonIds.includes(ch.id) ? (
+                    <a href={path}>{ch.title}</a>
+                  ) : (
+                    <>
+                      {l.title} <small>Outline only</small>
+                    </>
+                  )}
+                </li>
+              ))}
+            </ul>
+            <a class="source" href={source.url}>
+              {source.document} §{source.section} · p. {source.page} ↗
+            </a>
+          </details>
+        );
+      })}
+    </details>
+  ))}
+</div>

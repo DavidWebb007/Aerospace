@@ -1,0 +1,5106 @@
+{
+  "id": "programme-gate-ae",
+  "title": "GATE Aerospace Engineering",
+  "slug": "gate-ae",
+  "status": "review",
+  "schemaVersion": 1,
+  "revision": 1,
+  "createdAt": "2026-12-19T00:00:00Z",
+  "updatedAt": "2026-12-19T00:00:00Z",
+  "credits": "ILAE · AI-assisted original material",
+  "license": "Owner review pending",
+  "discipline": "Aerospace Engineering",
+  "description": "Study the seven subject areas of the GATE 2027 Aerospace paper.",
+  "language": "en",
+  "syllabusVersion": 2027,
+  "subjectIds": [
+    "g",
+    "m",
+    "f",
+    "o",
+    "a",
+    "s",
+    "p"
+  ],
+  "nodes": [
+    {
+      "id": "g",
+      "title": "General Aptitude",
+      "kind": "subject",
+      "year": 2027,
+      "parentId": null,
+      "order": 1,
+      "sourceItemIds": [],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "general-aptitude"
+    },
+    {
+      "id": "m",
+      "title": "Engineering Mathematics",
+      "kind": "subject",
+      "year": 2027,
+      "parentId": null,
+      "order": 2,
+      "sourceItemIds": [],
+      "category": "mixed",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "engineering-mathematics"
+    },
+    {
+      "id": "f",
+      "title": "Flight Mechanics",
+      "kind": "subject",
+      "year": 2027,
+      "parentId": null,
+      "order": 3,
+      "sourceItemIds": [],
+      "category": "mixed",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "flight-mechanics"
+    },
+    {
+      "id": "o",
+      "title": "Space Dynamics",
+      "kind": "subject",
+      "year": 2027,
+      "parentId": null,
+      "order": 4,
+      "sourceItemIds": [],
+      "category": "mixed",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "space-dynamics"
+    },
+    {
+      "id": "a",
+      "title": "Aerodynamics",
+      "kind": "subject",
+      "year": 2027,
+      "parentId": null,
+      "order": 5,
+      "sourceItemIds": [],
+      "category": "mixed",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "aerodynamics"
+    },
+    {
+      "id": "s",
+      "title": "Structures",
+      "kind": "subject",
+      "year": 2027,
+      "parentId": null,
+      "order": 6,
+      "sourceItemIds": [],
+      "category": "mixed",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "structures"
+    },
+    {
+      "id": "p",
+      "title": "Propulsion",
+      "kind": "subject",
+      "year": 2027,
+      "parentId": null,
+      "order": 7,
+      "sourceItemIds": [],
+      "category": "mixed",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "propulsion"
+    },
+    {
+      "id": "g1",
+      "title": "English grammar",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "g",
+      "order": 1,
+      "sourceItemIds": [],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "g1"
+    },
+    {
+      "id": "c-g1-1",
+      "title": "Verb tenses",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g1",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-g1-1"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g1-1"
+    },
+    {
+      "id": "c-g1-2",
+      "title": "Article choice",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g1",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-g1-2"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g1-2"
+    },
+    {
+      "id": "c-g1-3",
+      "title": "Adjective usage",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g1",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-g1-3"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g1-3"
+    },
+    {
+      "id": "c-g1-4",
+      "title": "Preposition choice",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g1",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-g1-4"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g1-4"
+    },
+    {
+      "id": "c-g1-5",
+      "title": "Joining clauses with conjunctions",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g1",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-g1-5"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g1-5"
+    },
+    {
+      "id": "c-g1-6",
+      "title": "Subject–verb agreement",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g1",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-g1-6"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g1-6"
+    },
+    {
+      "id": "c-g1-7",
+      "title": "Identifying other parts of speech",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g1",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-g1-7"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g1-7"
+    },
+    {
+      "id": "g2",
+      "title": "Language in context",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "g",
+      "order": 2,
+      "sourceItemIds": [],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "g2"
+    },
+    {
+      "id": "c-g2-1",
+      "title": "Word meanings",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g2",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-g2-1"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g2-1"
+    },
+    {
+      "id": "c-g2-2",
+      "title": "Interpreting idioms",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g2",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-g2-2"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g2-2"
+    },
+    {
+      "id": "c-g2-3",
+      "title": "Meaning of phrases",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g2",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-g2-3"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g2-3"
+    },
+    {
+      "id": "c-g2-4",
+      "title": "Reading for inference and detail",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g2",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-g2-4"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g2-4"
+    },
+    {
+      "id": "c-g2-5",
+      "title": "Reordering a narrative",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g2",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-g2-5"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g2-5"
+    },
+    {
+      "id": "g3",
+      "title": "Reading data",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "g",
+      "order": 3,
+      "sourceItemIds": [],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "g3"
+    },
+    {
+      "id": "c-g3-1",
+      "title": "Comparing bars",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g3",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-g3-1"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g3-1"
+    },
+    {
+      "id": "c-g3-2",
+      "title": "Shares in pie charts",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g3",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-g3-2"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g3-2"
+    },
+    {
+      "id": "c-g3-3",
+      "title": "Interpreting other graph types",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g3",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-g3-3"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g3-3"
+    },
+    {
+      "id": "c-g3-4",
+      "title": "Reading planar plots",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g3",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-g3-4"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g3-4"
+    },
+    {
+      "id": "c-g3-5",
+      "title": "Reading three-axis plots",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g3",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-g3-5"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g3-5"
+    },
+    {
+      "id": "c-g3-6",
+      "title": "Map interpretation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g3",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-g3-6"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g3-6"
+    },
+    {
+      "id": "c-g3-7",
+      "title": "Extracting tabular values",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g3",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-g3-7"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g3-7"
+    },
+    {
+      "id": "g4",
+      "title": "Calculation and estimation",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "g",
+      "order": 4,
+      "sourceItemIds": [],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "g4"
+    },
+    {
+      "id": "c-g4-1",
+      "title": "Comparing ratios",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-g4-1"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-1"
+    },
+    {
+      "id": "c-g4-2",
+      "title": "Percentage change",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-g4-2"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-2"
+    },
+    {
+      "id": "c-g4-3",
+      "title": "Evaluating powers",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-g4-3"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-3"
+    },
+    {
+      "id": "c-g4-4",
+      "title": "Laws of exponents",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-g4-4"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-4"
+    },
+    {
+      "id": "c-g4-5",
+      "title": "Logarithmic rules",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-g4-5"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-5"
+    },
+    {
+      "id": "c-g4-6",
+      "title": "Ordered selections",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-g4-6"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-6"
+    },
+    {
+      "id": "c-g4-7",
+      "title": "Unordered selections",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-g4-7"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-7"
+    },
+    {
+      "id": "c-g4-8",
+      "title": "Sums of series",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-g4-8"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-8"
+    },
+    {
+      "id": "c-g4-9",
+      "title": "Lengths, areas and volumes",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-g4-9"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-9"
+    },
+    {
+      "id": "c-g4-10",
+      "title": "Geometric relationships",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 10,
+      "sourceItemIds": [
+        "2027-g4-10"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-10"
+    },
+    {
+      "id": "c-g4-11",
+      "title": "Descriptive statistics",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 11,
+      "sourceItemIds": [
+        "2027-g4-11"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-11"
+    },
+    {
+      "id": "c-g4-12",
+      "title": "Event probabilities",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g4",
+      "order": 12,
+      "sourceItemIds": [
+        "2027-g4-12"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g4-12"
+    },
+    {
+      "id": "g5",
+      "title": "Analytical aptitude",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "g",
+      "order": 5,
+      "sourceItemIds": [],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "g5"
+    },
+    {
+      "id": "c-g5-1",
+      "title": "Deducing conclusions",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g5",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-g5-1"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g5-1"
+    },
+    {
+      "id": "c-g5-2",
+      "title": "Inducing rules from cases",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g5",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-g5-2"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g5-2"
+    },
+    {
+      "id": "c-g5-3",
+      "title": "Recognising analogies",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g5",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-g5-3"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g5-3"
+    },
+    {
+      "id": "c-g5-4",
+      "title": "Relations between numbers",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g5",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-g5-4"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g5-4"
+    },
+    {
+      "id": "c-g5-5",
+      "title": "Reasoning with number patterns",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g5",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-g5-5"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g5-5"
+    },
+    {
+      "id": "g6",
+      "title": "Spatial aptitude",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "g",
+      "order": 6,
+      "sourceItemIds": [],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "g6"
+    },
+    {
+      "id": "c-g6-1",
+      "title": "Translating a shape",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g6",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-g6-1"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g6-1"
+    },
+    {
+      "id": "c-g6-2",
+      "title": "Rotating a figure",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g6",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-g6-2"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g6-2"
+    },
+    {
+      "id": "c-g6-3",
+      "title": "Rescaling dimensions",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g6",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-g6-3"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g6-3"
+    },
+    {
+      "id": "c-g6-4",
+      "title": "Mirror images",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g6",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-g6-4"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g6-4"
+    },
+    {
+      "id": "c-g6-5",
+      "title": "Assembling parts",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g6",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-g6-5"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g6-5"
+    },
+    {
+      "id": "c-g6-6",
+      "title": "Grouping forms",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g6",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-g6-6"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g6-6"
+    },
+    {
+      "id": "c-g6-7",
+      "title": "Predicting paper folds",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g6",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-g6-7"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g6-7"
+    },
+    {
+      "id": "c-g6-8",
+      "title": "Predicting cuts",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g6",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-g6-8"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g6-8"
+    },
+    {
+      "id": "c-g6-9",
+      "title": "Planar patterns",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g6",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-g6-9"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g6-9"
+    },
+    {
+      "id": "c-g6-10",
+      "title": "Solid patterns",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "g6",
+      "order": 10,
+      "sourceItemIds": [
+        "2027-g6-10"
+      ],
+      "category": "GA",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-g6-10"
+    },
+    {
+      "id": "m1",
+      "title": "Linear algebra",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "m",
+      "order": 1,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "m1"
+    },
+    {
+      "id": "c-m1-1",
+      "title": "Vector operations",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m1",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-m1-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m1-1"
+    },
+    {
+      "id": "c-m1-2",
+      "title": "Matrix operations",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m1",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-m1-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m1-2"
+    },
+    {
+      "id": "c-m1-3",
+      "title": "Solving simultaneous linear systems",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m1",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-m1-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m1-3"
+    },
+    {
+      "id": "c-m1-4",
+      "title": "Determining rank",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m1",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-m1-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m1-4"
+    },
+    {
+      "id": "c-m1-5",
+      "title": "Finding eigenvalues",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m1",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-m1-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m1-5"
+    },
+    {
+      "id": "c-m1-6",
+      "title": "Finding eigenvectors",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m1",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-m1-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m1-6"
+    },
+    {
+      "id": "m2",
+      "title": "Single-variable calculus",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "m",
+      "order": 2,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "m2"
+    },
+    {
+      "id": "c-m2-1",
+      "title": "Functions of one argument",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m2",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-m2-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m2-1"
+    },
+    {
+      "id": "c-m2-2",
+      "title": "Evaluating limits",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m2",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-m2-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m2-2"
+    },
+    {
+      "id": "c-m2-3",
+      "title": "Testing continuity",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m2",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-m2-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m2-3"
+    },
+    {
+      "id": "c-m2-4",
+      "title": "Testing differentiability",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m2",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-m2-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m2-4"
+    },
+    {
+      "id": "c-m2-5",
+      "title": "Differentiating compositions",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m2",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-m2-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m2-5"
+    },
+    {
+      "id": "c-m2-6",
+      "title": "Finding local maxima",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m2",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-m2-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m2-6"
+    },
+    {
+      "id": "c-m2-7",
+      "title": "Finding local minima",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m2",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-m2-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m2-7"
+    },
+    {
+      "id": "c-m2-8",
+      "title": "Evaluating integrals",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m2",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-m2-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m2-8"
+    },
+    {
+      "id": "m3",
+      "title": "Fields and integral theorems",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "m",
+      "order": 3,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "m3"
+    },
+    {
+      "id": "c-m3-1",
+      "title": "Functions of several arguments",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-m3-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-1"
+    },
+    {
+      "id": "c-m3-2",
+      "title": "Partial differentiation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-m3-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-2"
+    },
+    {
+      "id": "c-m3-3",
+      "title": "Scalar-field gradients",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-m3-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-3"
+    },
+    {
+      "id": "c-m3-4",
+      "title": "Divergence of a field",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-m3-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-4"
+    },
+    {
+      "id": "c-m3-5",
+      "title": "Curl of a field",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-m3-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-5"
+    },
+    {
+      "id": "c-m3-6",
+      "title": "Derivative along a direction",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-m3-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-6"
+    },
+    {
+      "id": "c-m3-7",
+      "title": "Integrating along curves",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-m3-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-7"
+    },
+    {
+      "id": "c-m3-8",
+      "title": "Integrating over surfaces",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-m3-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-8"
+    },
+    {
+      "id": "c-m3-9",
+      "title": "Integrating over volumes",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-m3-9"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-9"
+    },
+    {
+      "id": "c-m3-10",
+      "title": "Stokes’ circulation theorem",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 10,
+      "sourceItemIds": [
+        "2027-m3-10"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-10"
+    },
+    {
+      "id": "c-m3-11",
+      "title": "Gauss’ divergence theorem",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 11,
+      "sourceItemIds": [
+        "2027-m3-11"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-11"
+    },
+    {
+      "id": "c-m3-12",
+      "title": "Green’s planar theorem",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m3",
+      "order": 12,
+      "sourceItemIds": [
+        "2027-m3-12"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m3-12"
+    },
+    {
+      "id": "m4",
+      "title": "Differential equations",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "m",
+      "order": 4,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "m4"
+    },
+    {
+      "id": "c-m4-1",
+      "title": "Linear first-order ODEs",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m4",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-m4-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m4-1"
+    },
+    {
+      "id": "c-m4-2",
+      "title": "Higher-order linear ODEs with constant coefficients",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m4",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-m4-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m4-2"
+    },
+    {
+      "id": "c-m4-3",
+      "title": "Classifying PDEs",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m4",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-m4-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m4-3"
+    },
+    {
+      "id": "c-m4-4",
+      "title": "Separating variables for waves",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m4",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-m4-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m4-4"
+    },
+    {
+      "id": "c-m4-5",
+      "title": "Separation for Laplace’s equation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m4",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-m4-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m4-5"
+    },
+    {
+      "id": "c-m4-6",
+      "title": "Separation for heat diffusion",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m4",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-m4-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m4-6"
+    },
+    {
+      "id": "m5",
+      "title": "Numerical methods",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "m",
+      "order": 5,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "m5"
+    },
+    {
+      "id": "c-m5-1",
+      "title": "Linear algebraic solvers",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m5",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-m5-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m5-1"
+    },
+    {
+      "id": "c-m5-2",
+      "title": "Nonlinear root finding",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m5",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-m5-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m5-2"
+    },
+    {
+      "id": "c-m5-3",
+      "title": "Interval bisection",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m5",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-m5-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m5-3"
+    },
+    {
+      "id": "c-m5-4",
+      "title": "Newton–Raphson iterations",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m5",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-m5-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m5-4"
+    },
+    {
+      "id": "c-m5-5",
+      "title": "Approximating derivatives",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m5",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-m5-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m5-5"
+    },
+    {
+      "id": "c-m5-6",
+      "title": "Trapezoidal quadrature",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m5",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-m5-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m5-6"
+    },
+    {
+      "id": "c-m5-7",
+      "title": "Simpson quadrature",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m5",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-m5-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m5-7"
+    },
+    {
+      "id": "c-m5-8",
+      "title": "Fitting a straight line",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m5",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-m5-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m5-8"
+    },
+    {
+      "id": "c-m5-9",
+      "title": "Least-squares estimation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m5",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-m5-9"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m5-9"
+    },
+    {
+      "id": "c-m5-10",
+      "title": "Interpolating between two points",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m5",
+      "order": 10,
+      "sourceItemIds": [
+        "2027-m5-10"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m5-10"
+    },
+    {
+      "id": "m6",
+      "title": "Harmonic and complex analysis",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "m",
+      "order": 6,
+      "sourceItemIds": [],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "m6"
+    },
+    {
+      "id": "c-m6-1",
+      "title": "Expanding periodic functions in Fourier series",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m6",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-m6-1"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m6-1"
+    },
+    {
+      "id": "c-m6-2",
+      "title": "Computing with complex numbers",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m6",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-m6-2"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m6-2"
+    },
+    {
+      "id": "c-m6-3",
+      "title": "Testing analyticity",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m6",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-m6-3"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m6-3"
+    },
+    {
+      "id": "c-m6-4",
+      "title": "Cauchy–Riemann conditions",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m6",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-m6-4"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m6-4"
+    },
+    {
+      "id": "m7",
+      "title": "Probability and statistics",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "m",
+      "order": 7,
+      "sourceItemIds": [],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "m7"
+    },
+    {
+      "id": "c-m7-1",
+      "title": "Basic probability rules",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m7",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-m7-1"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m7-1"
+    },
+    {
+      "id": "c-m7-2",
+      "title": "Bayesian updating",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m7",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-m7-2"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m7-2"
+    },
+    {
+      "id": "c-m7-3",
+      "title": "Arithmetic mean",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m7",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-m7-3"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m7-3"
+    },
+    {
+      "id": "c-m7-4",
+      "title": "Median of ordered data",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m7",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-m7-4"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m7-4"
+    },
+    {
+      "id": "c-m7-5",
+      "title": "Modal value",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m7",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-m7-5"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m7-5"
+    },
+    {
+      "id": "c-m7-6",
+      "title": "Computing variance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m7",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-m7-6"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m7-6"
+    },
+    {
+      "id": "c-m7-7",
+      "title": "Binomial probabilities",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m7",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-m7-7"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m7-7"
+    },
+    {
+      "id": "c-m7-8",
+      "title": "Normal probabilities",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m7",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-m7-8"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m7-8"
+    },
+    {
+      "id": "c-m7-9",
+      "title": "Poisson counts",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "m7",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-m7-9"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-m7-9"
+    },
+    {
+      "id": "f1",
+      "title": "Aircraft and atmosphere",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "f",
+      "order": 1,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "f1"
+    },
+    {
+      "id": "c-f1-1",
+      "title": "Standard atmospheric properties",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f1",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-f1-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f1-1"
+    },
+    {
+      "id": "c-f1-2",
+      "title": "Aircraft categories",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f1",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-f1-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f1-2"
+    },
+    {
+      "id": "c-f1-3",
+      "title": "Fixed-wing configurations",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f1",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-f1-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f1-3"
+    },
+    {
+      "id": "c-f1-4",
+      "title": "Roles of airframe components",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f1",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-f1-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f1-4"
+    },
+    {
+      "id": "c-f1-5",
+      "title": "Determining pressure altitude",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f1",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-f1-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f1-5"
+    },
+    {
+      "id": "c-f1-6",
+      "title": "Equivalent speed",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f1",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-f1-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f1-6"
+    },
+    {
+      "id": "c-f1-7",
+      "title": "Calibrated speed",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f1",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-f1-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f1-7"
+    },
+    {
+      "id": "c-f1-8",
+      "title": "Indicated speed",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f1",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-f1-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f1-8"
+    },
+    {
+      "id": "f2",
+      "title": "Flight instruments",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "f",
+      "order": 2,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "f2"
+    },
+    {
+      "id": "c-f2-1",
+      "title": "Reading an altimeter",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f2",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-f2-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f2-1"
+    },
+    {
+      "id": "c-f2-2",
+      "title": "Interpreting an airspeed gauge",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f2",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-f2-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f2-2"
+    },
+    {
+      "id": "c-f2-3",
+      "title": "Rate-of-climb indication",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f2",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-f2-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f2-3"
+    },
+    {
+      "id": "c-f2-4",
+      "title": "Turn and bank indications",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f2",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-f2-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f2-4"
+    },
+    {
+      "id": "f3",
+      "title": "Forces and controls",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "f",
+      "order": 3,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "f3"
+    },
+    {
+      "id": "c-f3-1",
+      "title": "Resolving aerodynamic forces",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f3",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-f3-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f3-1"
+    },
+    {
+      "id": "c-f3-2",
+      "title": "Aerodynamic moment components",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f3",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-f3-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f3-2"
+    },
+    {
+      "id": "c-f3-3",
+      "title": "Angle of attack",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f3",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-f3-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f3-3"
+    },
+    {
+      "id": "c-f3-4",
+      "title": "Sideslip angle",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f3",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-f3-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f3-4"
+    },
+    {
+      "id": "c-f3-5",
+      "title": "Lift augmentation devices",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f3",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-f3-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f3-5"
+    },
+    {
+      "id": "c-f3-6",
+      "title": "Roll actuation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f3",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-f3-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f3-6"
+    },
+    {
+      "id": "c-f3-7",
+      "title": "Pitch actuation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f3",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-f3-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f3-7"
+    },
+    {
+      "id": "c-f3-8",
+      "title": "Yaw actuation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f3",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-f3-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f3-8"
+    },
+    {
+      "id": "f4",
+      "title": "Aircraft performance",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "f",
+      "order": 4,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "f4"
+    },
+    {
+      "id": "c-f4-1",
+      "title": "Lift curve against incidence",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-f4-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-1"
+    },
+    {
+      "id": "c-f4-2",
+      "title": "Polar relation for drag",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-f4-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-2"
+    },
+    {
+      "id": "c-f4-3",
+      "title": "Takeoff performance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-f4-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-3"
+    },
+    {
+      "id": "c-f4-4",
+      "title": "Landing performance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-f4-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-4"
+    },
+    {
+      "id": "c-f4-5",
+      "title": "Steady climbing flight",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-f4-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-5"
+    },
+    {
+      "id": "c-f4-6",
+      "title": "Steady descending flight",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-f4-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-6"
+    },
+    {
+      "id": "c-f4-7",
+      "title": "Absolute altitude ceiling",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-f4-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-7"
+    },
+    {
+      "id": "c-f4-8",
+      "title": "Service altitude ceiling",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-f4-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-8"
+    },
+    {
+      "id": "c-f4-9",
+      "title": "Distance capability",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-f4-9"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-9"
+    },
+    {
+      "id": "c-f4-10",
+      "title": "Time aloft",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 10,
+      "sourceItemIds": [
+        "2027-f4-10"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-10"
+    },
+    {
+      "id": "c-f4-11",
+      "title": "Normal load factor",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 11,
+      "sourceItemIds": [
+        "2027-f4-11"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-11"
+    },
+    {
+      "id": "c-f4-12",
+      "title": "Turn performance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 12,
+      "sourceItemIds": [
+        "2027-f4-12"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-12"
+    },
+    {
+      "id": "c-f4-13",
+      "title": "Speed–load envelope",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f4",
+      "order": 13,
+      "sourceItemIds": [
+        "2027-f4-13"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f4-13"
+    },
+    {
+      "id": "f5",
+      "title": "Wind effects",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "f",
+      "order": 5,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "f5"
+    },
+    {
+      "id": "c-f5-1",
+      "title": "Headwind effect",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f5",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-f5-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f5-1"
+    },
+    {
+      "id": "c-f5-2",
+      "title": "Tailwind effect",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f5",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-f5-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f5-2"
+    },
+    {
+      "id": "c-f5-3",
+      "title": "Crosswind correction",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f5",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-f5-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f5-3"
+    },
+    {
+      "id": "f6",
+      "title": "Static stability and control",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "f",
+      "order": 6,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "f6"
+    },
+    {
+      "id": "c-f6-1",
+      "title": "Stability derivatives",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-f6-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-1"
+    },
+    {
+      "id": "c-f6-2",
+      "title": "Control effectiveness derivatives",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-f6-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-2"
+    },
+    {
+      "id": "c-f6-3",
+      "title": "Longitudinal stability with stick fixed",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-f6-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-3"
+    },
+    {
+      "id": "c-f6-4",
+      "title": "Longitudinal stability with stick free",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-f6-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-4"
+    },
+    {
+      "id": "c-f6-5",
+      "title": "Horizontal tail placement",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-f6-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-5"
+    },
+    {
+      "id": "c-f6-6",
+      "title": "Horizontal tail sizing",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-f6-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-6"
+    },
+    {
+      "id": "c-f6-7",
+      "title": "Directional restoring tendency",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-f6-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-7"
+    },
+    {
+      "id": "c-f6-8",
+      "title": "Vertical tail placement",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-f6-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-8"
+    },
+    {
+      "id": "c-f6-9",
+      "title": "Vertical tail sizing",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-f6-9"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-9"
+    },
+    {
+      "id": "c-f6-10",
+      "title": "Lateral restoring tendency",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 10,
+      "sourceItemIds": [
+        "2027-f6-10"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-10"
+    },
+    {
+      "id": "c-f6-11",
+      "title": "Dihedral effect",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 11,
+      "sourceItemIds": [
+        "2027-f6-11"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-11"
+    },
+    {
+      "id": "c-f6-12",
+      "title": "Wing sweep effect",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 12,
+      "sourceItemIds": [
+        "2027-f6-12"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-12"
+    },
+    {
+      "id": "c-f6-13",
+      "title": "Wing placement effect",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 13,
+      "sourceItemIds": [
+        "2027-f6-13"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-13"
+    },
+    {
+      "id": "c-f6-14",
+      "title": "Control hinge moments",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 14,
+      "sourceItemIds": [
+        "2027-f6-14"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-14"
+    },
+    {
+      "id": "c-f6-15",
+      "title": "Pilot stick forces",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f6",
+      "order": 15,
+      "sourceItemIds": [
+        "2027-f6-15"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f6-15"
+    },
+    {
+      "id": "f7",
+      "title": "Rigid-body balances",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "f",
+      "order": 7,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "f7"
+    },
+    {
+      "id": "c-f7-1",
+      "title": "Translational momentum balance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f7",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-f7-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f7-1"
+    },
+    {
+      "id": "c-f7-2",
+      "title": "Rotational momentum balance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f7",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-f7-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f7-2"
+    },
+    {
+      "id": "f8",
+      "title": "Flight dynamics",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "f",
+      "order": 8,
+      "sourceItemIds": [],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "f8"
+    },
+    {
+      "id": "c-f8-1",
+      "title": "Governing motion equations",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f8",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-f8-1"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f8-1"
+    },
+    {
+      "id": "c-f8-2",
+      "title": "Euler attitude coordinates",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f8",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-f8-2"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f8-2"
+    },
+    {
+      "id": "c-f8-3",
+      "title": "Separating longitudinal and lateral-directional dynamics",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f8",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-f8-3"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f8-3"
+    },
+    {
+      "id": "c-f8-4",
+      "title": "Longitudinal response modes",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f8",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-f8-4"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f8-4"
+    },
+    {
+      "id": "c-f8-5",
+      "title": "Coupled lateral and directional modes",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "f8",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-f8-5"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-f8-5"
+    },
+    {
+      "id": "o1",
+      "title": "Orbital mechanics",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "o",
+      "order": 1,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "o1"
+    },
+    {
+      "id": "c-o1-1",
+      "title": "Motion under a central force",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "o1",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-o1-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-o1-1"
+    },
+    {
+      "id": "c-o1-2",
+      "title": "Keplerian orbit geometry",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "o1",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-o1-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-o1-2"
+    },
+    {
+      "id": "c-o1-3",
+      "title": "Kepler’s ellipse law",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "o1",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-o1-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-o1-3"
+    },
+    {
+      "id": "c-o1-4",
+      "title": "Equal areas in equal times",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "o1",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-o1-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-o1-4"
+    },
+    {
+      "id": "c-o1-5",
+      "title": "Period and semi-major axis law",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "o1",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-o1-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-o1-5"
+    },
+    {
+      "id": "c-o1-6",
+      "title": "Minimum escape speed",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "o1",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-o1-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-o1-6"
+    },
+    {
+      "id": "o2",
+      "title": "Orbital manoeuvres",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "o",
+      "order": 2,
+      "sourceItemIds": [],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "o2"
+    },
+    {
+      "id": "c-o2-1",
+      "title": "Two-impulse Hohmann transfer",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "o2",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-o2-1"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-o2-1"
+    },
+    {
+      "id": "a1",
+      "title": "Fluid mechanics",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "a",
+      "order": 1,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "a1"
+    },
+    {
+      "id": "c-a1-1",
+      "title": "Velocity fields and kinematics",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-a1-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-1"
+    },
+    {
+      "id": "c-a1-2",
+      "title": "Instantaneous streamlines",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-a1-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-2"
+    },
+    {
+      "id": "c-a1-3",
+      "title": "Tracer streaklines",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-a1-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-3"
+    },
+    {
+      "id": "c-a1-4",
+      "title": "Particle pathlines",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-a1-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-4"
+    },
+    {
+      "id": "c-a1-5",
+      "title": "Integral mass balance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-a1-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-5"
+    },
+    {
+      "id": "c-a1-6",
+      "title": "Local continuity equation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-a1-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-6"
+    },
+    {
+      "id": "c-a1-7",
+      "title": "Integral linear momentum balance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-a1-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-7"
+    },
+    {
+      "id": "c-a1-8",
+      "title": "Local momentum equation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-a1-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-8"
+    },
+    {
+      "id": "c-a1-9",
+      "title": "Integral energy balance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-a1-9"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-9"
+    },
+    {
+      "id": "c-a1-10",
+      "title": "Local energy equation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 10,
+      "sourceItemIds": [
+        "2027-a1-10"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-10"
+    },
+    {
+      "id": "c-a1-11",
+      "title": "Dimensionless group construction",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 11,
+      "sourceItemIds": [
+        "2027-a1-11"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-11"
+    },
+    {
+      "id": "c-a1-12",
+      "title": "Conditions for dynamic similarity",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 12,
+      "sourceItemIds": [
+        "2027-a1-12"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-12"
+    },
+    {
+      "id": "c-a1-13",
+      "title": "Incompressible flow criterion",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 13,
+      "sourceItemIds": [
+        "2027-a1-13"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-13"
+    },
+    {
+      "id": "c-a1-14",
+      "title": "Newtonian stress law",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a1",
+      "order": 14,
+      "sourceItemIds": [
+        "2027-a1-14"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a1-14"
+    },
+    {
+      "id": "a2",
+      "title": "Viscous flow",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "a",
+      "order": 2,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "a2"
+    },
+    {
+      "id": "c-a2-1",
+      "title": "Hagen–Poiseuille pipe flow",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a2",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-a2-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a2-1"
+    },
+    {
+      "id": "c-a2-2",
+      "title": "Wall-driven Couette flow",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a2",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-a2-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a2-2"
+    },
+    {
+      "id": "c-a2-3",
+      "title": "Boundary-layer fundamentals",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a2",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-a2-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a2-3"
+    },
+    {
+      "id": "c-a2-4",
+      "title": "Measuring boundary-layer thickness",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a2",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-a2-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a2-4"
+    },
+    {
+      "id": "a3",
+      "title": "Planar potential flow",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "a",
+      "order": 3,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "a3"
+    },
+    {
+      "id": "c-a3-1",
+      "title": "Source field",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a3",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-a3-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a3-1"
+    },
+    {
+      "id": "c-a3-2",
+      "title": "Sink field",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a3",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-a3-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a3-2"
+    },
+    {
+      "id": "c-a3-3",
+      "title": "Doublet field",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a3",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-a3-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a3-3"
+    },
+    {
+      "id": "c-a3-4",
+      "title": "Isolated point vortex",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a3",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-a3-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a3-4"
+    },
+    {
+      "id": "c-a3-5",
+      "title": "Superposing singularities",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a3",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-a3-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a3-5"
+    },
+    {
+      "id": "c-a3-6",
+      "title": "Bernoulli energy relation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a3",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-a3-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a3-6"
+    },
+    {
+      "id": "a4",
+      "title": "Airfoils and wings",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "a",
+      "order": 4,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "incompressible-flow"
+    },
+    {
+      "id": "c-a4-1",
+      "title": "Airfoil geometry and terminology",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-a4-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-1"
+    },
+    {
+      "id": "c-a4-2",
+      "title": "Nondimensional lift",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-a4-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-2"
+    },
+    {
+      "id": "c-a4-3",
+      "title": "Nondimensional drag",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-a4-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-3"
+    },
+    {
+      "id": "c-a4-4",
+      "title": "Pitching moment coefficient",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-a4-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-4"
+    },
+    {
+      "id": "c-a4-5",
+      "title": "Kutta–Joukowski lift relation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-a4-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-5"
+    },
+    {
+      "id": "c-a4-6",
+      "title": "Thin airfoil theory",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-a4-6"
+      ],
+      "category": "core",
+      "lessonIds": [
+        "ch-001"
+      ],
+      "availability": "candidate",
+      "slug": "c-a4-6"
+    },
+    {
+      "id": "c-a4-7",
+      "title": "Trailing-edge Kutta condition",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-a4-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-7"
+    },
+    {
+      "id": "c-a4-8",
+      "title": "Formation of the starting vortex",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-a4-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-8"
+    },
+    {
+      "id": "c-a4-9",
+      "title": "Finite-span effects",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-a4-9"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-9"
+    },
+    {
+      "id": "c-a4-10",
+      "title": "Induced drag mechanism",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 10,
+      "sourceItemIds": [
+        "2027-a4-10"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-10"
+    },
+    {
+      "id": "c-a4-11",
+      "title": "Prandtl’s lifting-line model",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 11,
+      "sourceItemIds": [
+        "2027-a4-11"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-11"
+    },
+    {
+      "id": "c-a4-12",
+      "title": "First sonic point and critical Mach",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 12,
+      "sourceItemIds": [
+        "2027-a4-12"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-12"
+    },
+    {
+      "id": "c-a4-13",
+      "title": "Drag-divergence Mach number",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a4",
+      "order": 13,
+      "sourceItemIds": [
+        "2027-a4-13"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a4-13"
+    },
+    {
+      "id": "a5",
+      "title": "Compressible flow",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "a",
+      "order": 5,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "a5"
+    },
+    {
+      "id": "c-a5-1",
+      "title": "Density change and compressibility",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a5",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-a5-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a5-1"
+    },
+    {
+      "id": "c-a5-2",
+      "title": "One-dimensional gas dynamics",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a5",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-a5-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a5-2"
+    },
+    {
+      "id": "c-a5-3",
+      "title": "Isentropic relations",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a5",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-a5-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a5-3"
+    },
+    {
+      "id": "c-a5-4",
+      "title": "Normal shock jumps",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a5",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-a5-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a5-4"
+    },
+    {
+      "id": "c-a5-5",
+      "title": "Oblique shock turning",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a5",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-a5-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a5-5"
+    },
+    {
+      "id": "c-a5-6",
+      "title": "Prandtl–Meyer expansions",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a5",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-a5-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a5-6"
+    },
+    {
+      "id": "c-a5-7",
+      "title": "Gas flow in nozzles",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a5",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-a5-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a5-7"
+    },
+    {
+      "id": "c-a5-8",
+      "title": "Gas flow in diffusers",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a5",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-a5-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a5-8"
+    },
+    {
+      "id": "a6",
+      "title": "Ducts and pressure measurement",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "a",
+      "order": 6,
+      "sourceItemIds": [],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "a6"
+    },
+    {
+      "id": "c-a6-1",
+      "title": "Fanno flow with friction",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a6",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-a6-1"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a6-1"
+    },
+    {
+      "id": "c-a6-2",
+      "title": "Rayleigh flow with heating",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a6",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-a6-2"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a6-2"
+    },
+    {
+      "id": "c-a6-3",
+      "title": "U-tube pressure readings",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a6",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-a6-3"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a6-3"
+    },
+    {
+      "id": "c-a6-4",
+      "title": "Pitot pressure readings",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "a6",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-a6-4"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-a6-4"
+    },
+    {
+      "id": "s1",
+      "title": "Material response",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "s",
+      "order": 1,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "s1"
+    },
+    {
+      "id": "c-s1-1",
+      "title": "Stress components",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s1",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-s1-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s1-1"
+    },
+    {
+      "id": "c-s1-2",
+      "title": "Strain components",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s1",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-s1-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s1-2"
+    },
+    {
+      "id": "c-s1-3",
+      "title": "Steel stress–strain behaviour",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s1",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-s1-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s1-3"
+    },
+    {
+      "id": "c-s1-4",
+      "title": "Aluminium stress–strain behaviour",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s1",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-s1-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s1-4"
+    },
+    {
+      "id": "s2",
+      "title": "Linear elasticity · determinate and indeterminate systems",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "s",
+      "order": 2,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "s2"
+    },
+    {
+      "id": "c-s2-1",
+      "title": "Truss member stresses",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s2",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-s2-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s2-1"
+    },
+    {
+      "id": "c-s2-2",
+      "title": "Truss nodal deflections",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s2",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-s2-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s2-2"
+    },
+    {
+      "id": "c-s2-3",
+      "title": "Bar axial stress",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s2",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-s2-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s2-3"
+    },
+    {
+      "id": "c-s2-4",
+      "title": "Bar extension",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s2",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-s2-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s2-4"
+    },
+    {
+      "id": "c-s2-5",
+      "title": "Beam stresses",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s2",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-s2-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s2-5"
+    },
+    {
+      "id": "c-s2-6",
+      "title": "Beam deflection",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s2",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-s2-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s2-6"
+    },
+    {
+      "id": "c-s2-7",
+      "title": "Shaft stresses",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s2",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-s2-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s2-7"
+    },
+    {
+      "id": "c-s2-8",
+      "title": "Shaft angular deflection",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s2",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-s2-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s2-8"
+    },
+    {
+      "id": "s3",
+      "title": "Planar transformations and failure",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "s",
+      "order": 3,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "s3"
+    },
+    {
+      "id": "c-s3-1",
+      "title": "Rotating stress components in 2D",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s3",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-s3-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s3-1"
+    },
+    {
+      "id": "c-s3-2",
+      "title": "Rotating strain components in 2D",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s3",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-s3-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s3-2"
+    },
+    {
+      "id": "c-s3-3",
+      "title": "Mohr circle construction",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s3",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-s3-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s3-3"
+    },
+    {
+      "id": "c-s3-4",
+      "title": "Principal stress values",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s3",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-s3-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s3-4"
+    },
+    {
+      "id": "c-s3-5",
+      "title": "Principal strain values",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s3",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-s3-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s3-5"
+    },
+    {
+      "id": "c-s3-6",
+      "title": "Superposing loads",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s3",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-s3-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s3-6"
+    },
+    {
+      "id": "c-s3-7",
+      "title": "Maximum normal stress criterion",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s3",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-s3-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s3-7"
+    },
+    {
+      "id": "c-s3-8",
+      "title": "Tresca yield condition",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s3",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-s3-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s3-8"
+    },
+    {
+      "id": "c-s3-9",
+      "title": "von Mises equivalent stress",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s3",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-s3-9"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s3-9"
+    },
+    {
+      "id": "s4",
+      "title": "Energy, constitutive laws and stability",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "s",
+      "order": 4,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "s4"
+    },
+    {
+      "id": "c-s4-1",
+      "title": "Stored elastic energy",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s4",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-s4-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s4-1"
+    },
+    {
+      "id": "c-s4-2",
+      "title": "Castigliano’s energy principles",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s4",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-s4-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s4-2"
+    },
+    {
+      "id": "c-s4-3",
+      "title": "Hookean response in 3D",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s4",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-s4-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s4-3"
+    },
+    {
+      "id": "c-s4-4",
+      "title": "Plane stress idealisation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s4",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-s4-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s4-4"
+    },
+    {
+      "id": "c-s4-5",
+      "title": "Plane strain idealisation",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s4",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-s4-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s4-5"
+    },
+    {
+      "id": "c-s4-6",
+      "title": "Euler column instability",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s4",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-s4-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s4-6"
+    },
+    {
+      "id": "s5",
+      "title": "Thin-walled flight structures",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "s",
+      "order": 5,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "s5"
+    },
+    {
+      "id": "c-s5-1",
+      "title": "Twisting open sections",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s5",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-s5-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s5-1"
+    },
+    {
+      "id": "c-s5-2",
+      "title": "Twisting closed sections",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s5",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-s5-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s5-2"
+    },
+    {
+      "id": "c-s5-3",
+      "title": "Bending open sections",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s5",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-s5-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s5-3"
+    },
+    {
+      "id": "c-s5-4",
+      "title": "Bending closed sections",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s5",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-s5-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s5-4"
+    },
+    {
+      "id": "c-s5-5",
+      "title": "Shear in open sections",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s5",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-s5-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s5-5"
+    },
+    {
+      "id": "c-s5-6",
+      "title": "Shear in closed sections",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s5",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-s5-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s5-6"
+    },
+    {
+      "id": "c-s5-7",
+      "title": "Symmetric section analysis",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s5",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-s5-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s5-7"
+    },
+    {
+      "id": "c-s5-8",
+      "title": "Unsymmetric section analysis",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s5",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-s5-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s5-8"
+    },
+    {
+      "id": "c-s5-9",
+      "title": "Aircraft load cases",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s5",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-s5-9"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s5-9"
+    },
+    {
+      "id": "s6",
+      "title": "Structural vibration",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "s",
+      "order": 6,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "s6"
+    },
+    {
+      "id": "c-s6-1",
+      "title": "Undamped single-DOF free response",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s6",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-s6-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s6-1"
+    },
+    {
+      "id": "c-s6-2",
+      "title": "Damped single-DOF free response",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s6",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-s6-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s6-2"
+    },
+    {
+      "id": "c-s6-3",
+      "title": "Undamped single-DOF forced response",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s6",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-s6-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s6-3"
+    },
+    {
+      "id": "c-s6-4",
+      "title": "Damped single-DOF forced response",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s6",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-s6-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s6-4"
+    },
+    {
+      "id": "c-s6-5",
+      "title": "Undamped two-DOF free modes",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s6",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-s6-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s6-5"
+    },
+    {
+      "id": "s7",
+      "title": "Two-dimensional elasticity",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "s",
+      "order": 7,
+      "sourceItemIds": [],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "s7"
+    },
+    {
+      "id": "c-s7-1",
+      "title": "In-plane equilibrium equations",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s7",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-s7-1"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s7-1"
+    },
+    {
+      "id": "c-s7-2",
+      "title": "Strain compatibility conditions",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "s7",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-s7-2"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-s7-2"
+    },
+    {
+      "id": "p1",
+      "title": "Engine thermodynamics",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "p",
+      "order": 1,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "p1"
+    },
+    {
+      "id": "c-p1-1",
+      "title": "Thermodynamic fundamentals",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p1",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-p1-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p1-1"
+    },
+    {
+      "id": "c-p1-2",
+      "title": "Aircraft engine thrust",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p1",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-p1-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p1-2"
+    },
+    {
+      "id": "c-p1-3",
+      "title": "Propulsive system efficiencies",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p1",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-p1-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p1-3"
+    },
+    {
+      "id": "c-p1-4",
+      "title": "Engine effects on aircraft range",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p1",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-p1-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p1-4"
+    },
+    {
+      "id": "c-p1-5",
+      "title": "Brayton cycle analysis",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p1",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-p1-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p1-5"
+    },
+    {
+      "id": "p2",
+      "title": "Engine performance",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "p",
+      "order": 2,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "p2"
+    },
+    {
+      "id": "c-p2-1",
+      "title": "Ramjet performance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p2",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-p2-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p2-1"
+    },
+    {
+      "id": "c-p2-2",
+      "title": "Turbojet performance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p2",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-p2-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p2-2"
+    },
+    {
+      "id": "c-p2-3",
+      "title": "Turbofan performance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p2",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-p2-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p2-3"
+    },
+    {
+      "id": "c-p2-4",
+      "title": "Turboprop performance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p2",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-p2-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p2-4"
+    },
+    {
+      "id": "c-p2-5",
+      "title": "Turboshaft performance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p2",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-p2-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p2-5"
+    },
+    {
+      "id": "c-p2-6",
+      "title": "Afterburning effects",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p2",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-p2-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p2-6"
+    },
+    {
+      "id": "p3",
+      "title": "Stationary components and combustion",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "p",
+      "order": 3,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "p3"
+    },
+    {
+      "id": "c-p3-1",
+      "title": "Intake aerothermodynamics",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p3",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-p3-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p3-1"
+    },
+    {
+      "id": "c-p3-2",
+      "title": "Propelling nozzle aerothermodynamics",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p3",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-p3-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p3-2"
+    },
+    {
+      "id": "c-p3-3",
+      "title": "Gas turbine combustor types",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p3",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-p3-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p3-3"
+    },
+    {
+      "id": "c-p3-4",
+      "title": "Combustor arrangements",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p3",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-p3-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p3-4"
+    },
+    {
+      "id": "c-p3-5",
+      "title": "Combustion processes",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p3",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-p3-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p3-5"
+    },
+    {
+      "id": "c-p3-6",
+      "title": "Stoichiometric fuel–air ratio",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p3",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-p3-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p3-6"
+    },
+    {
+      "id": "p4",
+      "title": "Turbomachinery",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "p",
+      "order": 4,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "p4"
+    },
+    {
+      "id": "c-p4-1",
+      "title": "Axial compressor angular momentum balance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-p4-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-1"
+    },
+    {
+      "id": "c-p4-2",
+      "title": "Axial stage work",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-p4-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-2"
+    },
+    {
+      "id": "c-p4-3",
+      "title": "Axial pressure rise",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-p4-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-3"
+    },
+    {
+      "id": "c-p4-4",
+      "title": "Single axial stage characteristics",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-p4-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-4"
+    },
+    {
+      "id": "c-p4-5",
+      "title": "Compressor efficiency",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-p4-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-5"
+    },
+    {
+      "id": "c-p4-6",
+      "title": "Stage reaction ratio",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-p4-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-6"
+    },
+    {
+      "id": "c-p4-7",
+      "title": "Multiple axial stages",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-p4-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-7"
+    },
+    {
+      "id": "c-p4-8",
+      "title": "Centrifugal stage dynamics",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 8,
+      "sourceItemIds": [
+        "2027-p4-8"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-8"
+    },
+    {
+      "id": "c-p4-9",
+      "title": "Inducer function",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 9,
+      "sourceItemIds": [
+        "2027-p4-9"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-9"
+    },
+    {
+      "id": "c-p4-10",
+      "title": "Impeller work",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 10,
+      "sourceItemIds": [
+        "2027-p4-10"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-10"
+    },
+    {
+      "id": "c-p4-11",
+      "title": "Diffuser pressure recovery",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 11,
+      "sourceItemIds": [
+        "2027-p4-11"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-11"
+    },
+    {
+      "id": "c-p4-12",
+      "title": "Axial turbine stage performance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p4",
+      "order": 12,
+      "sourceItemIds": [
+        "2027-p4-12"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p4-12"
+    },
+    {
+      "id": "p5",
+      "title": "Rocket propulsion",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "p",
+      "order": 5,
+      "sourceItemIds": [],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "p5"
+    },
+    {
+      "id": "c-p5-1",
+      "title": "Rocket thrust balance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p5",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-p5-1"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p5-1"
+    },
+    {
+      "id": "c-p5-2",
+      "title": "Specific impulse definition",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p5",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-p5-2"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p5-2"
+    },
+    {
+      "id": "c-p5-3",
+      "title": "Rocket performance relations",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p5",
+      "order": 3,
+      "sourceItemIds": [
+        "2027-p5-3"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p5-3"
+    },
+    {
+      "id": "c-p5-4",
+      "title": "Multiple rocket stages",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p5",
+      "order": 4,
+      "sourceItemIds": [
+        "2027-p5-4"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p5-4"
+    },
+    {
+      "id": "c-p5-5",
+      "title": "Chemical propulsion principles",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p5",
+      "order": 5,
+      "sourceItemIds": [
+        "2027-p5-5"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p5-5"
+    },
+    {
+      "id": "c-p5-6",
+      "title": "Solid motor performance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p5",
+      "order": 6,
+      "sourceItemIds": [
+        "2027-p5-6"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p5-6"
+    },
+    {
+      "id": "c-p5-7",
+      "title": "Liquid engine performance",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p5",
+      "order": 7,
+      "sourceItemIds": [
+        "2027-p5-7"
+      ],
+      "category": "core",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p5-7"
+    },
+    {
+      "id": "p6",
+      "title": "Turbine integration",
+      "kind": "module",
+      "year": 2027,
+      "parentId": "p",
+      "order": 6,
+      "sourceItemIds": [],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "p6"
+    },
+    {
+      "id": "c-p6-1",
+      "title": "Cooling turbine blades",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p6",
+      "order": 1,
+      "sourceItemIds": [
+        "2027-p6-1"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p6-1"
+    },
+    {
+      "id": "c-p6-2",
+      "title": "Matching turbine and compressor",
+      "kind": "concept",
+      "year": 2027,
+      "parentId": "p6",
+      "order": 2,
+      "sourceItemIds": [
+        "2027-p6-2"
+      ],
+      "category": "special",
+      "lessonIds": [],
+      "availability": "outline",
+      "slug": "c-p6-2"
+    }
+  ]
+}

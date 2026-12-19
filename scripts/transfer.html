@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>ILAE • Local ZIP transfer</title>
+<style>body{max-width:58rem;margin:4vh auto;padding:1rem;color:#173451;font:1rem/1.65 system-ui}button,input,select{padding:.6rem;font:inherit;max-width:100%;margin:.4rem 0;box-sizing:border-box}button{cursor:pointer;background:#173451;color:white;border:0;border-radius:.3rem}textarea{display:block;width:100%;height:30vh}output{display:block;background:#edf4fa;padding:1rem;overflow-wrap:anywhere}code{overflow-wrap:anywhere}</style>
+<h1>ILAE · Transfer v0.1.0</h1>
+<p>Select the original full or changes ZIP. This page stays on your computer. It accepts only the two exact release archives. Keep the extracted folder private.</p>
+<input type="file" accept=".zip" aria-label="Choose release ZIP" id="zip"><output id="status" role="status">Waiting for a release file.</output>
+<section hidden id="tools"><h2>Extract to a new folder</h2>
+<p>On desktop Chrome or Edge choose an empty folder. For the changes ZIP, upload only the contents of overlay after checking APPLY.md.</p>
+<button id="write">Choose empty folder and extract</button>
+<h2>Individual file transfer</h2><p>Choose a path, then download the file or copy its text into GitHub’s Create new file screen. Preserve dotfiles. Download binary files.</p>
+<select id="paths" aria-label="Path"></select><br><button id="download">Download selected file</button> <button id="copy">Select text for copying</button>
+<textarea readonly aria-label="File contents" id="source"></textarea></section>
+<script>
+'use strict'
+const expected=/*HASHES*/{}
+const by=id=>document.getElementById(id)
+const files=new Map(),paths=by('paths'),statusBox=by('status'),source=by('source')
+const decode=b=>new TextDecoder('utf-8',{fatal:true}).decode(b)
+function check(ok){if(!ok)throw Error('Unrecognized or damaged release. Use an original v0.1.0 ZIP from the handover.')}
+by('zip').onchange=async e=>{
+ by('tools').hidden=true;paths.replaceChildren();files.clear()
+ try{
+ const file=e.target.files[0];check(file&&file.size<10000000)
+ const bytes=await file.arrayBuffer()
+ const sum=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(n=>n.toString(16).padStart(2,'0')).join('')
+ check(Object.hasOwn(expected,sum))
+ const view=new DataView(bytes),u16=i=>view.getUint16(i,true),u32=i=>view.getUint32(i,true)
+ let i=0
+ while(u32(i)===0x04034b50){
+ const n=u16(i+26),start=i+30+n+u16(i+28),size=u32(i+18),path=decode(bytes.slice(i+30,i+30+n))
+ check(!u16(i+8)&&!u16(i+6)&&!files.has(path)&&path.split('/').every(x=>/^[a-zA-Z0-9_.\[\]-]+$/.test(x)&&x!=='.'&&x!=='..'))
+ files.set(path,bytes.slice(start,start+size));paths.add(new Option(path,path));i=start+size
+ }
+ check(files.size===expected[sum]&&u32(i)===0x02014b50)
+ statusBox.textContent='Verified '+files.size+' files. SHA-256 '+sum
+ by('tools').hidden=false;paths.onchange()
+ }catch(error){statusBox.textContent=error.message}
+}
+paths.onchange=()=>{try{source.value=decode(files.get(paths.value));by('copy').disabled=false}catch{source.value='Binary file. Use Download.';by('copy').disabled=true}}
+by('copy').onclick=()=>{source.focus();source.select()}
+by('download').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([files.get(paths.value)]));a.download=paths.value.split('/').pop();a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+}
+async function extract(root){
+ for await(const entry of root.keys())throw Error('Choose a completely empty folder. No existing files were changed.')
+ for(const [path,data] of files){
+ const parts=path.split('/'),name=parts.pop();let dir=root
+ for(const part of parts)dir=await dir.getDirectoryHandle(part,{create:true})
+ const file=await dir.getFileHandle(name,{create:true}),writer=await file.createWritable()
+ await writer.write(data);await writer.close()
+ }
+ statusBox.textContent='Extracted '+files.size+' files. Verify hidden files in GitHub.'
+}
+by('write').onclick=async()=>{
+ try{
+ if(!window.showDirectoryPicker)throw Error('Folder writing unavailable. Use individual transfer below or desktop Chrome or Edge.')
+ await extract(await window.showDirectoryPicker({mode:'readwrite'}))
+ }catch(error){statusBox.textContent=error.message+' If interrupted, start again in another empty folder.'}
+}
+</script></html>

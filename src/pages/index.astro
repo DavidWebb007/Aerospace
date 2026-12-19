@@ -1,0 +1,52 @@
+---
+import Frame from "../components/Frame.astro";
+import { show, available } from "../site";
+import { ch, path, subjects, route, root, children } from "../model";
+---
+
+<Frame title="Home">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">
+        {show ? "GATE 2027   /   AE" : "Independent study"}
+      </div>
+      <h1>Aerospace Engineering</h1>
+      <p>
+        {show
+          ? "Explore the syllabus from first principles, from the air flowing over a wing to the orbit of a spacecraft."
+          : "An independent, free learning project. Educational material is under review."}
+      </p>
+      <a class="action" href={show ? root : "/about/"}>
+        {show ? "Explore the syllabus" : "About the project"} <span>→</span>
+      </a>
+    </div>
+    <img width="560" height="310" src="/orbit.svg" alt="" />
+  </section>
+  {available && (
+    <section class="featured">
+      <div>
+        <div class="eyebrow">Featured chapter · Aerodynamics</div>
+        <h2>
+          <a href={path}>{ch.title}</a>
+        </h2>
+      </div>
+      <a class="read" href={path}>
+        Read chapter →
+      </a>
+    </section>
+  )}
+  {show && (
+    <section>
+      <h2>Browse by subject</h2>
+      <div class="subjects">
+        {subjects.map((s, i) => (
+          <a href={route(s)}>
+            <span>0{i + 1}</span>
+            {s.title}
+            <small>{children(s.id).length} modules</small>→
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+</Frame>

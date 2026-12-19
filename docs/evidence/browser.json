@@ -1,0 +1,70 @@
+{
+  "results": [
+    {
+      "name": "chromium",
+      "version": "158.0.8127.0",
+      "ms": 10532,
+      "metrics": {
+        "cls": 0.05531187942416168,
+        "lcp": 180,
+        "clickToFrames": 97.60000000009313,
+        "files": [
+          [
+            "reader.js",
+            1377
+          ],
+          [
+            "Frame.BHy_76sT.css",
+            2872
+          ],
+          [
+            "_..D5NcmrcN.css",
+            4330
+          ],
+          [
+            "noto-sans-latin-400-normal.BTkUljjl.woff2",
+            13443
+          ],
+          [
+            "noto-sans-latin-700-normal.CrvTEWhy.woff2",
+            13787
+          ],
+          [
+            "noto-serif-latin-700-normal.CIw17UNa.woff2",
+            15555
+          ],
+          [
+            "KaTeX_Main-Regular.B22Nviop.woff2",
+            26600
+          ],
+          [
+            "KaTeX_Math-Italic.t53AETM-.woff2",
+            16768
+          ],
+          [
+            "KaTeX_Size2-Regular.Dy4dx90m.woff2",
+            5531
+          ],
+          [
+            "",
+            18298
+          ]
+        ],
+        "bytes": 118561
+      }
+    },
+    {
+      "name": "firefox",
+      "version": "162.0.1",
+      "ms": 8532,
+      "metrics": {}
+    },
+    {
+      "name": "webkit",
+      "version": "27.2",
+      "ms": 10609,
+      "metrics": {}
+    }
+  ],
+  "errors": []
+}

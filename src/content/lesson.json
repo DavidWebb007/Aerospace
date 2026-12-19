@@ -1,0 +1,2490 @@
+{
+  "chapter": {
+    "id": "ch-001",
+    "title": "Thin Airfoil Theory — Lift, Camber and Zero-Lift Angle",
+    "slug": "thin-airfoil-theory",
+    "status": "review",
+    "schemaVersion": 1,
+    "revision": 1,
+    "createdAt": "2026-12-19T00:00:00Z",
+    "updatedAt": "2026-12-19T00:00:00Z",
+    "credits": "ILAE · AI-assisted original material",
+    "license": "Owner review pending",
+    "programmeId": "programme-gate-ae",
+    "subjectId": "a",
+    "moduleId": "a4",
+    "order": 1,
+    "learningLevels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "estimatedReadingMinutes": 12,
+    "prerequisiteIds": [
+      "c-a3-4",
+      "c-m3-7",
+      "c-m6-1"
+    ],
+    "learningObjectives": [
+      "Predict the sign and slope of section lift.",
+      "Derive the camber correction from a vortex sheet.",
+      "Recover the zero-lift angle from a measurement."
+    ],
+    "blocks": [
+      {
+        "id": "geometry",
+        "type": "heading",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Why can a level airfoil lift?"
+        }
+      },
+      {
+        "id": "text-1",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Imagine bringing a wing section into a horizontal wind tunnel. Set the straight line joining its nose and tail parallel to the flow. A symmetric section now gives the air identical paths in a geometric sense. Reflection symmetry and smooth departure at the tail select zero circulation. Curve the middle upwards and that symmetry disappears.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "text-2",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "The air must follow the local surface. A curved mean line turns the flow even when its endpoints are level. The pressure difference that produces lift also turns the wake downwards. Parcels that pass above and below have no obligation to meet again at the trailing edge.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "drawing",
+        "type": "figure",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "assetId": "fig-1"
+        }
+      },
+      {
+        "id": "text-4",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "The chord is our x axis and z points up normal to it. Positive α raises the nose. In these chord axes the wind therefore has a small positive normal component. We count clockwise bound circulation as positive so that positive lift is upwards relative to the flow.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "symbols",
+        "type": "heading",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Nomenclature and SI units"
+        }
+      },
+      {
+        "id": "symbols-table",
+        "type": "variables",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "lift"
+        }
+      },
+      {
+        "id": "flow",
+        "type": "heading",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "From flow tangency to a vortex sheet"
+        }
+      },
+      {
+        "id": "text-8",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Assume a thin section, gentle camber and small incidence in steady, attached, low-speed flow. Outside the sheet the ideal fluid is incompressible and irrotational. Write velocity as the gradient of a potential Φ. Continuity then gives ∇²Φ = 0. Superposing vortices along the chord preserves this equation away from the sheet.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "text-9",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Replace the surfaces by their mean line halfway between them. At first order, evaluate the velocity on the chord. The normal velocity must equal the forward speed times the local slope. Neglect products of small quantities such as the perturbation in forward velocity times slope.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "display-tangent",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "tangent"
+        }
+      },
+      {
+        "id": "text-11",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "A clockwise element γ(ξ) dξ induces downward velocity to its right. Its signed upward contribution is −γ(ξ) dξ divided by 2π(x−ξ). Add all elements, substitute into the tangency condition and divide by the stream speed.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "display-sheet",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "sheet"
+        }
+      },
+      {
+        "id": "text-13",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Tangency alone admits different circulations. The Kutta condition selects smooth departure at a sharp trailing edge. The two limiting tangential velocities there must agree, so the sheet strength falls to zero. During start-up, vorticity shed into the wake balances the developing bound circulation.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "fourier",
+        "type": "heading",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Solving for circulation"
+        }
+      },
+      {
+        "id": "text-15",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Stretch the two ends of the chord into an angular interval. The leading edge maps to zero and the trailing edge to π. Use φ for the integration point and θ for the observation point.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "display-map",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "map"
+        }
+      },
+      {
+        "id": "text-17",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Choose a leading term that can grow like the inverse square root of distance at the nose but vanishes at the tail. Sine modes adjust the distribution without spoiling that trailing-edge limit.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "display-series",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "series"
+        }
+      },
+      {
+        "id": "text-19",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "After the change of variables the kernel is sin φ divided by (cos φ − cos θ). Multiplying by cot(φ/2) gives a numerator 1 + cos φ. Its integral divided by π yields one because the principal value of the reciprocal denominator integrates to zero. Each sine mode gives −cos(nθ), using the identity below.",
+          "ref": "sheet"
+        }
+      },
+      {
+        "id": "display-pv",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "pv"
+        }
+      },
+      {
+        "id": "text-21",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Thus s = α − A₀ + Σ Aₙ cos(nθ). Average over 0 to π to isolate the constant. Multiply by cos(nθ) and integrate again. Orthogonal modes vanish and each squared nonconstant cosine integrates to π/2.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "display-constant",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "constant"
+        }
+      },
+      {
+        "id": "display-harmonic",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "harmonic"
+        }
+      },
+      {
+        "id": "text-24",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Integrate the sheet along the chord. The cotangent contributes the integral of 1 + cos θ, equal to π. Only n = 1 survives the sine projection because dx supplies sin θ. Its weight is π/2.",
+          "ref": "series"
+        }
+      },
+      {
+        "id": "display-circulation",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "circulation"
+        }
+      },
+      {
+        "id": "result",
+        "type": "heading",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Lift slope and the zero-lift angle"
+        }
+      },
+      {
+        "id": "text-27",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Apply Kutta–Joukowski with our clockwise sign. Divide the resulting force per span by dynamic pressure times chord. Density and speed cancel from the coefficient, though both still affect the force.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "display-force",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "force"
+        }
+      },
+      {
+        "id": "display-coefficient",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "coefficient"
+        }
+      },
+      {
+        "id": "text-30",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Set the bracket to zero. Substituting both projections leaves a weighted mean slope. The factor 1 − cos θ gives slopes near the trailing edge greater weight.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "display-zero",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "zero"
+        }
+      },
+      {
+        "id": "display-lift",
+        "type": "formulaReference",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "formulaId": "lift"
+        }
+      },
+      {
+        "id": "text-33",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "For a symmetric mean line s is zero everywhere, so αL0 vanishes. The slope is 2π per radian. One degree adds π/180 radians, so the slope per degree is π²/90 ≈ 0.10966. Camber shifts the intercept while the ideal slope stays fixed.",
+          "ref": "lift"
+        }
+      },
+      {
+        "id": "examples",
+        "type": "heading",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Worked examples"
+        }
+      },
+      {
+        "id": "text-35",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "1 · Symmetric section. A tunnel runs at 30 m/s with density 1.2 kg/m³ and a 0.5 m chord. At 2°, the angle is 2π/180 = 0.03491 rad. Multiply by 2π to obtain 0.21932. Dynamic pressure is 540 Pa. Lift per metre is 540 × 0.5 × 0.21932 ≈ 59.22 N/m. Doubling speed at fixed incidence would quadruple this force.",
+          "ref": "force"
+        }
+      },
+      {
+        "id": "text-36",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "2 · Cambered section. At 3° with zero lift at −2°, the effective angle is 3 − (−2) = 5°. Convert once to 0.08727 rad. The result is 0.54831, exactly the model prediction for a symmetric profile at 5°. At zero incidence the cambered section still delivers 0.21932. Pitch down to −2° to cancel it.",
+          "ref": "lift"
+        }
+      },
+      {
+        "id": "text-37",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "3 · Inverse problem. A linear fit gives a section coefficient of 0.40 at 1°. Using the ideal slope, solve for the intercept angle. Subtract 0.40/(2π) = 0.063662 rad from 0.017453 rad. The result is −0.046209 rad or −2.648°. Back-substitution gives 0.40. One observation cannot independently establish both slope and intercept.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "text-38",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "4 · Geometry to lift. As enrichment, let u = x/c and z/c = 4m u(1 − u), with peak camber ratio m = 0.02. Differentiate to get s = 4m(1 − 2u) = 4m cos θ. The constant projection of slope vanishes and A₁ = 4m. Hence αL0 = −2m = −0.04 rad, about −2.29°. At zero incidence the coefficient is 4πm ≈ 0.25133.",
+          "ref": "harmonic"
+        }
+      },
+      {
+        "id": "limits",
+        "type": "heading",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Where the model fails"
+        }
+      },
+      {
+        "id": "text-40",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "A finite wing sheds trailing vorticity. Downwash reduces local effective incidence, so a wing lift coefficient based on planform area generally grows more slowly than the section value. Use the section result as input to a spanwise model. Multiplying a single tunnel load by span assumes uniform loading.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "text-41",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "A stall involves viscous separation. This straight line has no mechanism to predict maximum lift, stall angle or profile drag. Large thickness, steep camber, compressibility and low Reynolds number effects can all spoil the prediction. For engineering decisions compare with measured section polars at matched flow conditions.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "text-42",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "GATE technique · Identify whether the problem gives a slope per degree, per radian or an actual measured curve. Check the sign of the zero crossing before substitution. A common double conversion is to use 0.10966 with radians. Keep guard digits until the last step.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "checks",
+        "type": "heading",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Check your understanding"
+        }
+      },
+      {
+        "id": "text-44",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "These original problems are self-checks. Try each one before revealing the two hints and solution.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "practice-q-mcq",
+        "type": "question",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "questionId": "q-mcq"
+        }
+      },
+      {
+        "id": "practice-q-msq",
+        "type": "question",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "questionId": "q-msq"
+        }
+      },
+      {
+        "id": "practice-q-nat",
+        "type": "question",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "questionId": "q-nat"
+        }
+      },
+      {
+        "id": "recap",
+        "type": "heading",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Revision and glossary"
+        }
+      },
+      {
+        "id": "text-49",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Start with tangency, impose smooth departure, integrate the sheet, then convert circulation to lift. Check the zero crossing, the units of slope and whether the problem describes a section or a wing.",
+          "ref": "lift"
+        }
+      },
+      {
+        "id": "text-50",
+        "type": "paragraph",
+        "schemaVersion": 1,
+        "audiences": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "data": {
+          "text": "Camber means curvature of the mean line relative to the chord. Incidence here means chord angle relative to the freestream. Circulation is a signed contour integral of tangential velocity. A vortex sheet is an idealised surface across which tangential velocity jumps. A polar relates aerodynamic coefficients over a range of flow conditions.",
+          "ref": ""
+        }
+      },
+      {
+        "id": "level-0",
+        "type": "focus",
+        "schemaVersion": 1,
+        "audiences": [
+          0
+        ],
+        "data": {
+          "title": "Picture the zero crossing",
+          "text": "Draw a horizontal wind arrow and a straight chord. Tilt the nose up, then down. A symmetric profile changes lift sign as the chord crosses the arrow. On a curved profile, find the neutral angle by looking for zero force instead of aligning the chord. Start with the figure and examples 1 and 2."
+        }
+      },
+      {
+        "id": "level-1",
+        "type": "focus",
+        "schemaVersion": 1,
+        "audiences": [
+          1
+        ],
+        "data": {
+          "title": "Read a lift graph",
+          "text": "Put angle on the horizontal axis and lift coefficient on the vertical. Mark (−2°, 0). A rise of about 0.11 per degree puts the next point at (−1°, 0.11). Continue to 0° and compare your result with example 2. Read the slope as change divided by change."
+        }
+      },
+      {
+        "id": "level-2",
+        "type": "focus",
+        "schemaVersion": 1,
+        "audiences": [
+          2
+        ],
+        "data": {
+          "title": "Check the dimensions",
+          "text": "A vortex element has strength in square metres per second. Divide by distance to recover induced speed. Then multiply total circulation by density and speed. The product has units kg/s², equal to newtons per metre. Track this cancellation through the force equation."
+        }
+      },
+      {
+        "id": "level-3",
+        "type": "focus",
+        "schemaVersion": 1,
+        "audiences": [
+          3
+        ],
+        "data": {
+          "title": "Find the effective angle first",
+          "text": "For a question with a negative zero-lift angle, sketch the zero crossing to the left of the origin. Count degrees from that crossing to the stated incidence. A 4° separation gives about 0.44, a useful estimate before entering numbers. Then try all three checks."
+        }
+      },
+      {
+        "id": "level-4",
+        "type": "focus",
+        "schemaVersion": 1,
+        "audiences": [
+          4
+        ],
+        "data": {
+          "title": "Enrichment · inspect the modes",
+          "text": "Add ε cos(2θ) to the physical slope. Its mean and first cosine projection both vanish by orthogonality. The integrated lift is unchanged but the second mode can alter pitching moment. This gives a useful counterexample to inferring geometry from lift alone."
+        }
+      },
+      {
+        "id": "level-5",
+        "type": "focus",
+        "schemaVersion": 1,
+        "audiences": [
+          5
+        ],
+        "data": {
+          "title": "Enrichment · test the prediction",
+          "text": "Choose a measured section polar with documented Mach number, Reynolds number and transition treatment. Fit a line over an attached interval and estimate the zero crossing as minus intercept divided by slope. Repeat with narrower intervals. Report slope uncertainty, shifts in the crossing and residual curvature separately. A good regression alone cannot validate the flow assumptions."
+        }
+      }
+    ],
+    "relatedQuestionIds": [
+      "q-mcq",
+      "q-msq",
+      "q-nat"
+    ],
+    "references": [
+      {
+        "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+      },
+      {
+        "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+        "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+      },
+      {
+        "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+        "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+      }
+    ]
+  },
+  "formulas": [
+    {
+      "id": "tangent",
+      "title": "Tangency",
+      "slug": "tangent",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "U_\\infty\\alpha+w(x)=U_\\infty s(x)",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "Use sin α ≈ α with α in radians.",
+      "derivationId": "flow",
+      "subjectId": "a",
+      "relatedIds": [],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sheet",
+      "title": "Sheet equation",
+      "slug": "sheet",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "\\frac{1}{2\\pi U_\\infty}\\mathrm{PV}\\!\\int_0^c\\frac{\\gamma(\\xi)}{x-\\xi}\\,d\\xi=\\alpha-s(x)",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "PV means remove equal tiny intervals on either side of x before taking the limit.",
+      "derivationId": "flow",
+      "subjectId": "a",
+      "relatedIds": [
+        "tangent"
+      ],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "title": "Chord transformation",
+      "slug": "map",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "x=\\tfrac c2(1-\\cos\\theta),\\quad dx=\\tfrac c2\\sin\\theta\\,d\\theta",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "The Jacobian matters when summing circulation.",
+      "derivationId": "fourier",
+      "subjectId": "a",
+      "relatedIds": [
+        "sheet"
+      ],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "series",
+      "title": "Vortex expansion",
+      "slug": "series",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "\\frac{\\gamma}{2U_\\infty}= A_0\\cot\\frac{\\theta}{2}+\\sum_{n=1}^{\\infty} A_n\\sin(n\\theta)",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "Here n is a positive integer. The leading singularity is integrable.",
+      "derivationId": "fourier",
+      "subjectId": "a",
+      "relatedIds": [
+        "map"
+      ],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pv",
+      "title": "Principal-value identity",
+      "slug": "pv",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "\\frac1\\pi\\mathrm{PV}\\!\\int_0^\\pi\\frac{\\sin(n\\phi)\\sin\\phi}{\\cos\\phi-\\cos\\theta}\\,d\\phi=-\\cos(n\\theta)",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "For n = 1, divide 1 − cos²φ by the denominator. Higher modes follow from the sine recurrence.",
+      "derivationId": "fourier",
+      "subjectId": "a",
+      "relatedIds": [
+        "series"
+      ],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "constant",
+      "title": "Constant term",
+      "slug": "constant",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "A_0=\\alpha-\\frac1\\pi\\int_0^\\pi s(\\theta)\\,d\\theta",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "Evaluate the physical slope at the transformed station.",
+      "derivationId": "fourier",
+      "subjectId": "a",
+      "relatedIds": [
+        "pv"
+      ],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "harmonic",
+      "title": "Cosine projection",
+      "slug": "harmonic",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "A_n=\\frac2\\pi\\int_0^\\pi s(\\theta)\\cos(n\\theta)\\,d\\theta",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "Different sheet conventions can reverse coefficient signs. Keep the expansion and its projections together.",
+      "derivationId": "fourier",
+      "subjectId": "a",
+      "relatedIds": [
+        "constant"
+      ],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "circulation",
+      "title": "Bound circulation",
+      "slug": "circulation",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "\\Gamma=\\int_0^c\\gamma\\,dx=\\pi c U_\\infty(A_0+A_1/2)",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "Higher harmonics can change the pressure distribution without changing total lift.",
+      "derivationId": "fourier",
+      "subjectId": "a",
+      "relatedIds": [
+        "harmonic"
+      ],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "force",
+      "title": "Section force",
+      "slug": "force",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "L'=\\rho U_\\infty\\Gamma,\\quad q_\\infty=\\tfrac12\\rho U_\\infty^2",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "Both lift per span and dynamic pressure times chord have units of N/m.",
+      "derivationId": "result",
+      "subjectId": "a",
+      "relatedIds": [
+        "circulation"
+      ],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "coefficient",
+      "title": "Section coefficient",
+      "slug": "coefficient",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "c_l=\\frac{L'}{q_\\infty c}=2\\pi(A_0+A_1/2)",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "This coefficient belongs to a two-dimensional section.",
+      "derivationId": "result",
+      "subjectId": "a",
+      "relatedIds": [
+        "force"
+      ],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "zero",
+      "title": "Zero-lift angle",
+      "slug": "zero",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "\\alpha_{L0}=\\frac1\\pi\\int_0^\\pi s(\\theta)(1-\\cos\\theta)\\,d\\theta",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "Ordinary positive camber often gives a negative zero-lift angle. Reflex camber can change the sign.",
+      "derivationId": "result",
+      "subjectId": "a",
+      "relatedIds": [
+        "coefficient"
+      ],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "title": "Thin airfoil lift law",
+      "slug": "lift",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "latex": "c_l=2\\pi(\\alpha-\\alpha_{L0})",
+      "variables": [
+        {
+          "symbol": "x, ξ",
+          "description": "Station from the nose and integration station",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "c, z",
+          "description": "Chord length and mean-line height",
+          "unit": "m",
+          "dimensions": "L"
+        },
+        {
+          "symbol": "s",
+          "description": "Mean-line slope dz/dx",
+          "unit": "1",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "α, αL0",
+          "description": "Incidence and incidence for zero lift",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "θ, φ",
+          "description": "Mapped chord coordinates",
+          "unit": "rad",
+          "dimensions": "1"
+        },
+        {
+          "symbol": "U∞, w",
+          "description": "Stream speed and induced upward speed",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "γ",
+          "description": "Clockwise sheet strength per unit chord distance",
+          "unit": "m/s",
+          "dimensions": "L T⁻¹"
+        },
+        {
+          "symbol": "Γ",
+          "description": "Clockwise circulation",
+          "unit": "m²/s",
+          "dimensions": "L² T⁻¹"
+        },
+        {
+          "symbol": "ρ",
+          "description": "Fluid density",
+          "unit": "kg/m³",
+          "dimensions": "M L⁻³"
+        },
+        {
+          "symbol": "q∞",
+          "description": "Freestream dynamic pressure",
+          "unit": "Pa",
+          "dimensions": "M L⁻¹ T⁻²"
+        },
+        {
+          "symbol": "L′",
+          "description": "Lift per unit span",
+          "unit": "N/m",
+          "dimensions": "M T⁻²"
+        },
+        {
+          "symbol": "Aₙ, cₗ",
+          "description": "Series coefficients and section lift coefficient",
+          "unit": "1",
+          "dimensions": "1"
+        }
+      ],
+      "assumptions": [
+        "Thin, gently cambered section",
+        "Small angles, attached steady two-dimensional incompressible inviscid outer flow"
+      ],
+      "usage": "Enter both angles in radians. The lift curve crosses the horizontal axis at αL0.",
+      "derivationId": "result",
+      "subjectId": "a",
+      "relatedIds": [
+        "zero"
+      ],
+      "references": [
+        {
+          "title": "MIT Unified Engineering • Fluids 3, Fourier solution and lift",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2008/LectureNotes/f03.pdf"
+        },
+        {
+          "title": "MIT Unified Engineering • Fluids 4, parabolic camber",
+          "url": "https://web.mit.edu/16.unified/www/SPRING/fluids/Spring2005/Lecture_Notes/f04.pdf"
+        },
+        {
+          "title": "MIT 16.100 • Lecture 16, lift and zero-lift angle",
+          "url": "https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/ff4a132896f0cf896b9f82929a55a40a_16100lectre16_cg.pdf"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q-mcq",
+      "title": "MCQ self-check",
+      "slug": "q-mcq",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "type": "MCQ",
+      "subjectId": "a",
+      "topicId": "c-a4-6",
+      "difficulty": "moderate",
+      "learningLevel": 3,
+      "marks": 1,
+      "negativeMarks": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "statement": {
+        "markdown": "A symmetric section moves from −1° to +2°. What is the change in lift coefficient?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "0.1097"
+        },
+        {
+          "id": "B",
+          "text": "0.3290"
+        },
+        {
+          "id": "C",
+          "text": "0.2193"
+        },
+        {
+          "id": "D",
+          "text": "18.85"
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "B"
+        ]
+      },
+      "hints": [
+        "Compute the change in angle first.",
+        "Use π²/90 for each degree."
+      ],
+      "solution": {
+        "markdown": "B. The increment is 2 − (−1) = 3°. The coefficient increases by 3π²/90 = 0.32899. Option C gives the final value alone."
+      },
+      "estimatedTimeSeconds": 90,
+      "source": {
+        "type": "original",
+        "year": 2026,
+        "reference": "ILAE ch-001 r1"
+      }
+    },
+    {
+      "id": "q-msq",
+      "title": "MSQ self-check",
+      "slug": "q-msq",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "type": "MSQ",
+      "subjectId": "a",
+      "topicId": "c-a4-6",
+      "difficulty": "moderate",
+      "learningLevel": 3,
+      "marks": 1,
+      "negativeMarks": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "statement": {
+        "markdown": "Which statements follow from the ideal thin-section model?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "The slope is 2π per radian."
+        },
+        {
+          "id": "B",
+          "text": "The theory locates stall."
+        },
+        {
+          "id": "C",
+          "text": "At αL0 the net section lift vanishes."
+        },
+        {
+          "id": "D",
+          "text": "Zero net lift always means zero local pressure difference."
+        }
+      ],
+      "answer": {
+        "correctOptionIds": [
+          "A",
+          "C"
+        ],
+        "evaluation": "exact-set"
+      },
+      "hints": [
+        "Differentiate the lift law.",
+        "Consider whether an integral can vanish while its integrand varies."
+      ],
+      "solution": {
+        "markdown": "A and C. The derivative is 2π and equal angles make the difference zero. B requires separation physics. D fails because opposite loading contributions can cancel even when the sheet is locally nonzero."
+      },
+      "estimatedTimeSeconds": 90,
+      "source": {
+        "type": "original",
+        "year": 2026,
+        "reference": "ILAE ch-001 r1"
+      }
+    },
+    {
+      "id": "q-nat",
+      "title": "NAT self-check",
+      "slug": "q-nat",
+      "status": "review",
+      "schemaVersion": 1,
+      "revision": 1,
+      "createdAt": "2026-12-19T00:00:00Z",
+      "updatedAt": "2026-12-19T00:00:00Z",
+      "credits": "ILAE · AI-assisted original material",
+      "license": "Owner review pending",
+      "type": "NAT",
+      "subjectId": "a",
+      "topicId": "c-a4-6",
+      "difficulty": "moderate",
+      "learningLevel": 3,
+      "marks": 1,
+      "negativeMarks": {
+        "numerator": 0,
+        "denominator": 1
+      },
+      "statement": {
+        "markdown": "At −1° a section has αL0 = −4°. Find its dimensionless lift coefficient to three decimal places."
+      },
+      "options": [],
+      "answer": {
+        "minimum": 0.3285,
+        "maximum": 0.3295,
+        "unit": "dimensionless"
+      },
+      "hints": [
+        "Subtract the negative angle.",
+        "Multiply the resulting degrees by π/180 before applying the slope."
+      ],
+      "solution": {
+        "markdown": "The effective angle is +3° or π/60 rad. Multiplying by 2π gives π²/30 = 0.3289868, which rounds to 0.329."
+      },
+      "estimatedTimeSeconds": 90,
+      "source": {
+        "type": "original",
+        "year": 2026,
+        "reference": "ILAE ch-001 r1"
+      }
+    }
+  ],
+  "asset": {
+    "assetId": "fig-1",
+    "type": "svg",
+    "pathOrProviderId": "src/content/section.svg",
+    "title": "Section geometry",
+    "alt": "Flow runs to the right. The leading edge sits above the trailing edge. The dashed mean line arches above the chord. Positive lift points up.",
+    "caption": "Positive incidence α is measured from the chord towards the oncoming stream direction (velocity to the right). Curvature and angle are exaggerated.",
+    "creator": "ILAE",
+    "source": "Original vector construction",
+    "rights": "Owner review pending",
+    "credit": "ILAE",
+    "bytes": 1212,
+    "digest": "b4bf084f039eff5c3a82c4be7a125a54c9c3aeb74c558e8a6e88bf1eba89ebf5",
+    "offlineAllowed": false,
+    "width": 760,
+    "height": 340
+  }
+}

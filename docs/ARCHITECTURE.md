@@ -1,0 +1,6 @@
+# Architecture · ADR 000
+Static Astro and strict TypeScript assemble validated records into HTML. Single programme v1, no dynamic backend, framework hydration or external font calls. src/model.ts checks Zod contracts, hierarchy, sign-off and math. src/site.ts selects the route set. src/pages and components share navigation and generate one canonical path from records. public/reader.js is the small progressive enhancement layer. CSS owns print, responsive layout and modes. The first release uses immutable data files, not an authoring endpoint.
+
+Production runs scripts/build.mjs with a fixed public setting and checks emitted files after creation. The private mode targets review, outside dist. CI creates a local frame viewer from the private output. scripts/fixture.mjs copies a controlled set into a disposable directory. Hosted preview URLs are unnecessary. The cost is full rebuilds and manual approval changes. Move future content processing to partitioned indexes when measurements justify this.
+
+Keep subsequent service, engine, content and storage boundaries in master §§7–13. No CMS decision yet. Future phases must resolve rename redirects, editorial Markdown parity, progress migration, anonymous storage, exercises, exams, isolated lab workers, discovery and offline packaging in order. No new architecture approved here.

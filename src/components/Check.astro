@@ -1,0 +1,36 @@
+---
+import type { Question } from "../model";
+interface Props {
+  q: Question;
+}
+const { q } = Astro.props;
+---
+
+<section class="check">
+  <h3>
+    {q.type} ·{" "}
+    {q.type === "NAT"
+      ? "Numerical answer"
+      : q.type === "MSQ"
+        ? "Select all that apply"
+        : "Choose one"}
+  </h3>
+  <p>{q.statement.markdown}</p>
+  {q.options.length > 0 && (
+    <ol type="A">
+      {q.options.map((o) => (
+        <li>{o.text}</li>
+      ))}
+    </ol>
+  )}
+  {q.hints.map((hint, i) => (
+    <details>
+      <summary>Hint {i + 1}</summary>
+      <p>{hint}</p>
+    </details>
+  ))}
+  <details>
+    <summary>Worked solution</summary>
+    <p>{q.solution.markdown}</p>
+  </details>
+</section>

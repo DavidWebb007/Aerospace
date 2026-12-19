@@ -1,0 +1,206 @@
+---
+import {
+  ch,
+  formulas,
+  math,
+  questions,
+  get,
+  route,
+  asset,
+  svg,
+} from "../model";
+import { adjacent } from "../site";
+import Tree from "./Tree.astro";
+import Check from "./Check.astro";
+import "katex/dist/katex.min.css";
+const eq = (id: string) => formulas.find((f) => f.id === id)!;
+const number = (id: string) => formulas.indexOf(eq(id)) + 1;
+const image =
+  "data:image/svg+xml;base64," + Buffer.from(svg).toString("base64");
+const names = [
+  "Foundation",
+  "Beginner",
+  "Undergraduate",
+  "GATE",
+  "Advanced",
+  "Research & professional",
+];
+---
+
+<progress
+  id="progress"
+  aria-label="Page reading position"
+  value="0"
+  max="1"
+></progress>
+<div class="layout">
+  <aside>
+    <details id="outline">
+      <summary>Programme syllabus</summary>
+      <Tree compact />
+    </details>
+  </aside>
+  <article>
+    <div class="eyebrow">
+      {get(ch.moduleId).title} · Chapter {ch.order}
+    </div>
+    <h1>{ch.title}</h1>
+    <div class="line">
+      <small>
+        {ch.estimatedReadingMinutes} min read · Revision {ch.revision}
+      </small>
+      <label>
+        Level{" "}
+        <select id="level">
+          {names.map((name, i) => (
+            <option value={i} selected={i === 3}>
+              L{i} · {name}
+            </option>
+          ))}
+        </select>
+      </label>
+    </div>
+    <p>
+      How much lift can a curved section produce at{" "}
+      <span set:html={math("0^\\circ", false)} />? Start with the direction of
+      the flow and follow it all the way to a number.
+    </p>
+    <div class="note">
+      <h2>Learning objectives</h2>
+      <ul>
+        {ch.learningObjectives.map((t) => (
+          <li>{t}</li>
+        ))}
+      </ul>
+      <strong>Prerequisites</strong>
+      <p>{ch.prerequisiteIds.map((x) => get(x).title).join(" · ")}</p>
+    </div>
+    {ch.blocks.map(
+      (b) =>
+        b.type === "focus" && (
+          <section data-level={b.audiences[0]} hidden={b.audiences[0] !== 3}>
+            <h2>{b.data.title}</h2>
+            <p>{b.data.text}</p>
+          </section>
+        ),
+    )}
+    <nav class="toc" aria-label="In this chapter">
+      <h2>In this chapter</h2>
+      {ch.blocks.map(
+        (b) => b.type === "heading" && <a href={"#" + b.id}>{b.data.text}</a>,
+      )}
+      <a href="#references">References</a>
+    </nav>
+    {ch.blocks.map((b) => {
+      switch (b.type) {
+        case "heading":
+          return <h2 id={b.id}>{b.data.text}</h2>;
+        case "paragraph":
+          return (
+            <p>
+              {b.data.text}{" "}
+              {b.data.ref && (
+                <a href={"#" + b.data.ref}>Equation ({number(b.data.ref)})</a>
+              )}
+            </p>
+          );
+        case "formulaReference": {
+          const f = eq(b.data.formulaId);
+          return (
+            <div id={f.id} class="eq">
+              <div class="line">
+                <strong>{f.title}</strong>
+                <span>({number(f.id)})</span>
+              </div>
+              <div
+                class="scroll"
+                tabindex="0"
+                role="region"
+                aria-label={f.title}
+                set:html={math(f.latex)}
+              />
+              <small>{f.usage}</small>
+            </div>
+          );
+        }
+        case "figure":
+          return (
+            <figure>
+              <a href="#large">
+                <img
+                  loading="lazy"
+                  width={asset.width}
+                  height={asset.height}
+                  src={image}
+                  alt={asset.alt}
+                />
+              </a>
+              <figcaption>
+                Figure 1 · {asset.caption}{" "}
+                <a id="normal" href="#large">
+                  Full size
+                </a>
+              </figcaption>
+              <div id="large" tabindex="-1">
+                <a href="#normal">Close figure ×</a>
+                <img src={image} alt={asset.alt} />
+              </div>
+            </figure>
+          );
+        case "variables":
+          return (
+            <div tabindex="0" role="region" aria-label="Symbols" class="scroll">
+              <table>
+                <caption>
+                  Table 1 · M, L and T denote mass, length and time. 1 means
+                  dimensionless.
+                </caption>
+                <thead>
+                  <tr>
+                    {["Symbol", "Meaning", "SI", "Dimensions"].map((x) => (
+                      <th scope="col">{x}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {eq(b.data.formulaId).variables.map((v) => (
+                    <tr>
+                      <th scope="row">{v.symbol}</th>
+                      <td>{v.description}</td>
+                      <td>{v.unit}</td>
+                      <td>{v.dimensions}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        case "question":
+          return (
+            <Check q={questions.find((q) => q.id === b.data.questionId)!} />
+          );
+        default:
+          return null;
+      }
+    })}
+    <h2 id="references">References</h2>
+    <ul>
+      {ch.references.map((r) => (
+        <li>
+          <a href={r.url}>{r.title} (PDF)</a>
+        </li>
+      ))}
+    </ul>
+    <p>
+      Original ILAE explanation and diagram · GATE AE §3, core. Fourier analysis
+      and research tasks extend the exam treatment.
+    </p>
+    <nav class="line" aria-label="Reading links">
+      {adjacent.previous && (
+        <a href={adjacent.previous.path}>Previous chapter</a>
+      )}
+      <a href={route(get(ch.subjectId))}>← Back to Aerodynamics</a>
+      {adjacent.next && <a href={adjacent.next.path}>Next chapter</a>}
+    </nav>
+  </article>
+</div>

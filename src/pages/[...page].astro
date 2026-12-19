@@ -1,0 +1,132 @@
+---
+import Frame from "../components/Frame.astro";
+import Tree from "../components/Tree.astro";
+import Lesson from "../components/Lesson.astro";
+import { show, available } from "../site";
+import {
+  subjects,
+  route,
+  program,
+  path,
+  root,
+  ch,
+  get,
+  children,
+} from "../model";
+const info: Record<string, string> = {
+  About:
+    "I ❤️ Aerospace Engineering is an independent, free study project. We connect physical reasoning, mathematics and exam practice. We have no affiliation with GATE or SEBI. Learning examples are unsuitable for flight operations or design certification.",
+  Privacy:
+    "Read without an account. This site saves only your mode, text size and selected reading level in this browser on this origin. Reset restores defaults. Another browser, profile or domain has separate settings. We use no analytics or ads. Hosting providers may process network requests. External references open their own sites.",
+  Accessibility:
+    "Use Tab and Shift+Tab to move, Enter to follow links, and Space to expand a focused summary. The first link skips navigation. Use your browser zoom or A− and A+. Choose Reading for warm paper. A focused wide equation or table scrolls with arrow keys. In a chapter, Escape closes the syllabus and returns focus to its heading. Print includes opened solutions automatically when scripting is enabled.",
+  Attribution:
+    "Text and vector drawings were created for ILAE with AI assistance. Rights are reserved pending owner approval. Noto Sans and Noto Serif use the SIL Open Font License. KaTeX uses the MIT license. Linked source documents belong to their respective authors. This project does not reproduce official examination papers.",
+};
+export function getStaticPaths() {
+  return [
+    "about",
+    "privacy",
+    "accessibility",
+    "attribution",
+    ...(show ? ["/learn/", root, ...subjects.map(route)] : []),
+    ...(available ? [path] : []),
+  ].map((p) => ({ params: { page: p.replace(/^\/|\/$/g, "") } }));
+}
+const url = "/" + Astro.params.page + "/";
+const s = subjects.find((x) => route(x) === url);
+const isLesson = url === path,
+  overview = url === "/learn/";
+const title = isLesson
+  ? ch.title
+  : (s?.title ??
+    (overview
+      ? program.title
+      : url === root
+        ? "GATE 2027 syllabus"
+        : Object.keys(info).find((i) => url === "/" + i.toLowerCase() + "/")!));
+const crumbs =
+  info[title] || overview
+    ? [[title]]
+    : [
+        ["GATE AE", "/learn/"],
+        ...(url === root ? [] : [["Syllabus", root]]),
+        ...(isLesson
+          ? [
+              [get(ch.subjectId).title, route(get(ch.subjectId))],
+              ["Chapter " + ch.order],
+            ]
+          : [[title]]),
+      ];
+---
+
+<Frame title={title} crumbs={crumbs}>
+  {info[title] ? (
+    <article>
+      <h1>{title}</h1>
+      <p>{info[title]}</p>
+      {title === "Attribution" && (
+        <a href="/notices.txt">Third-party notices</a>
+      )}
+    </article>
+  ) : isLesson ? (
+    <Lesson />
+  ) : (
+    <>
+      <div class="eyebrow">GATE AE · 2027</div>
+      <h1>{title}</h1>
+      {overview ? (
+        <>
+          <p>
+            {program.description} The paper has 65 questions worth 100 marks.
+            General Aptitude accounts for 15 marks, Engineering Mathematics for
+            13 and the remaining AE topics for 72.
+          </p>
+          <p>
+            <a href={root}>Open the full syllabus →</a>
+          </p>
+          <div class="subjects">
+            {subjects.map((x) => (
+              <a href={route(x)}>
+                {x.title}
+                <small>{children(x.id).length} modules</small>→
+              </a>
+            ))}
+          </div>
+        </>
+      ) : (
+        <>
+          <p>
+            {s
+              ? children(s.id).length +
+                " modules · " +
+                children(s.id).reduce((n, m) => n + children(m.id).length, 0) +
+                " concepts."
+              : "Seven subjects · 42 modules · 296 concepts. Flight Mechanics and Space Dynamics share AE Section 2."}{" "}
+            Expand a module to see its topics.{" "}
+            {available && (!s || s.id === "a") ? (
+              <a href={path}>Read Thin Airfoil Theory →</a>
+            ) : (
+              "Unlinked topics are outlines."
+            )}
+          </p>
+          <p class="note">
+            For each AE section, at least 90% of questions cover core topics and
+            at most 10% cover special topics. General Aptitude uses its own
+            categories.
+          </p>
+          <Tree subject={s} />
+        </>
+      )}
+      <p>
+        <a href="https://gate2027.iitm.ac.in/exam_papers_and_syllabus">
+          IIT Madras syllabus index ↗
+        </a>{" "}
+        ·{" "}
+        <a href="https://gate2027.iitm.ac.in/question_paper_pattern">
+          Paper pattern ↗
+        </a>
+      </p>
+    </>
+  )}
+</Frame>
